@@ -1,0 +1,6 @@
+{
+  "name": "Atakum Sahil Rehberi",
+  "description": "Atakum sahil bandı için rekreasyon, spor, sosyal yaşam odaklarını bir araya getiren interaktif bir dijital rehber ve konum yönlendiricisi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
